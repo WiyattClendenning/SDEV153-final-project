@@ -26,7 +26,7 @@ h1{
     font-family: Impact, sans-serif;
     font-size: 100 px;
     padding-top: 50px;
-    padding-Bottom: 130px;
+    padding-Bottom: 170px;
     color: whitesmoke;
     -webkit-text-stroke: 1px black;
 }
@@ -35,7 +35,7 @@ p{
     font-family: Impact, sans-serif;
     color: whitesmoke;
     padding: 40px;
-    text-align: left;
+    text-align: center;
 }
 
 
@@ -57,10 +57,15 @@ footer{
     font-size: 20px;
 }
 
-footer a {
+li{
+    padding: 10px;
+}
+
+a {
+    font-size:20px;
     color: white;
 }
 
-footer a:hover {
+a:hover {
     color: gray;
 }
