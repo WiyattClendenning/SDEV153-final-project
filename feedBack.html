@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>MyPortfolio</title>
+</head>
+<body>
+
+
+    <header>
+        <h1 style="text-align: center;">Feedback</h1>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a>
+            <a href="navigation.html">My Projects</a>
+            <a href="feedBack.html">Feedback</a>
+        </nav>
+    </header>
+
+
+    <main id = "main">
+        <p>This page is so I can know what feedback you have about my games, and I appreciate any input you can provide.</p>
+
+        <form id = "feedbackForm">
+
+            <fieldset>
+                <legend>Game Evaluation</legend>
+
+                <label for="game">Game Name:</label>
+                <select id="game" name="game" required>
+                    <option value="">Select a Game</option>
+                    <option value="1">1 - Hellborne Crusade</option>
+                    <option value="2">2 - Dont Touch My Computer!</option>
+                </select>
+
+                <br><br>
+
+                <label for="rating">Overall Rating:</label>
+                <select id="rating" name="rating" required>
+                    <option value="">Select a Rating</option>
+                    <option value="1">1 - Poor</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="3">3 - Average</option>
+                    <option value="4">4 - Good</option>
+                    <option value="5">5 - Excellent</option>
+                </select>
+
+
+                <br><br>
+
+                <label for="comments">Additional Comments:</label>
+                <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter your comments here..."></textarea>
+            </fieldset>
+
+            <button type="submit">Submit Evaluation</button>
+        </form>
+        <p id="successMessage" style="display: none;">Feedback submitted successfully! Thank you for your input.</p>
+    </main>
+     
+    
+    <footer>
+        <p>You can find me on <a href ="https://wiyattc.itch.io/">My Itch.io!</a> |  <a href ="https://www.pixilart.com/wiyattclen">Pixilart</a> | <a href ="https://www.instagram.com/wiyattcdevlog/">Instagram</a></p>
+    </footer>
+    <script>
+        const form = document.getElementById("feedbackForm");
+        const message = document.getElementById("successMessage");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            message.style.display = "block";
+
+            form.reset();
+        });
+    </script>
+</body>
+</html>
