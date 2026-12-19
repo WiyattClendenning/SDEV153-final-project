@@ -97,3 +97,16 @@ article{
     border: 2px solid black;
     background-color: rgba(0, 0, 0, 0.5);
 }
+
+form {
+    width: 400px;
+    margin: 0 auto;
+}
+
+label{
+    color: white;
+}
+
+legend{
+    color: white;
+}
